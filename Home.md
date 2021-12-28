@@ -36,7 +36,7 @@
 <p align="center">
   <img alt="Light Mode" src="https://user-images.githubusercontent.com/92322613/147544294-08b1c1ee-b3cc-49fd-a010-ab20ebb3a055.PNG" width="47%"> 
 &nbsp; &nbsp; &nbsp; &nbsp;
-  <img alt="Dark Mode" src="https://user-images.githubusercontent.com/92322613/147545577-9b473ec3-ddfd-4fb6-830d-5face0660e96.PNG" width="47">
+  <img alt="Dark Mode" src="https://user-images.githubusercontent.com/92322613/147545577-9b473ec3-ddfd-4fb6-830d-5face0660e96.PNG" width="47%">
 </p>
 <p align="center">
   <img alt="Light Mode" src="https://user-images.githubusercontent.com/92322613/147546568-404e13c8-029e-418d-b28e-ee64b7498774.PNG" width="47%"> 
